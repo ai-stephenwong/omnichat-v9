@@ -1,0 +1,78 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/Users/stephen.wong/Projects-AI-Agents/omnichat-v9/*)",
+      "Write(/Users/stephen.wong/Projects-AI-Agents/omnichat-v9/*)",
+      "Edit(/Users/stephen.wong/Projects-AI-Agents/omnichat-v9/*)",
+      "Bash(git:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(node:*)",
+      "Bash(cp:*)",
+      "Bash(mv:*)",
+      "Bash(mkdir:*)",
+      "Bash(mkdir -p:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(rm:*)",
+      "Bash(rm -r:*)",
+      "Bash(rm -rf:*)",
+      "Bash(zip:*)",
+      "Bash(unzip:*)",
+      "Bash(cat:*)",
+      "Bash(source:*)",
+      "Bash(chmod:*)",
+      "Bash(sed:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(echo:*)",
+      "Bash(doppler:*)",
+      "Bash(/Users/stephen.wong/homebrew/bin/doppler:*)",
+      "Bash(/Users/stephen.wong/homebrew/bin/brew:*)",
+      "Bash(bash:*)",
+      "Bash(which:*)",
+      "Bash(sw_vers)",
+      "Bash(python3:*)",
+      "Bash(test:*)",
+      "Bash(wc:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(sort:*)",
+      "Bash(diff:*)",
+      "Bash(touch:*)",
+      "Bash(pwd)",
+      "Bash(env:*)",
+      "Bash(export:*)",
+      "Bash(tr:*)",
+      "Bash(cut:*)",
+      "Bash(awk:*)",
+      "Bash(xargs:*)",
+      "WebSearch",
+      "mcp__github__*",
+      "mcp__vercel__*",
+      "mcp__cloudflare-api__*",
+      "mcp__neon__*",
+      "mcp__resend__*",
+      "mcp__upstash__*",
+      "mcp__railway__*",
+      "mcp__sentry__*",
+      "mcp__google-tag-manager__*",
+      "Write(/Users/stephen.wong/Projects-AI-Agents/-The Genesis/tributes/inbox/*)"
+    ],
+    "deny": [],
+    "additionalDirectories": []
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"/Users/stephen.wong/Projects-AI-Agents/omnichat-v9/.claude/hooks/check-credential-inspection.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
